@@ -1,0 +1,8 @@
+/bin/
+.DS_Store
+
+# Local MySQL password, never commit
+/db.properties
+
+# Eclipse workspace files (if this folder is opened as the workspace)
+/.metadata/

@@ -1,0 +1,10 @@
+# Copy this file to db.properties (same folder) and enter your local MySQL settings.
+# db.properties is ignored by git: the password is never pushed to GitHub.
+db.url=jdbc:mysql://localhost:3306/campus_atm_db?connectTimeout=5000
+db.user=root
+db.password=YOUR_MYSQL_PASSWORD
+
+# Optional: extra wait (milliseconds) inside every database operation, for the class demo.
+# It makes the "Processing" status and the row lock in the concurrency test easy to see.
+# Use 0 for normal speed.
+demo.delay.ms=1000

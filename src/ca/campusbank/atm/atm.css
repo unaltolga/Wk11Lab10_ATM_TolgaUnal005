@@ -1,0 +1,99 @@
+/* Campus Bank ATM: one small stylesheet for all screens. */
+.root {
+    -fx-font-family: "System";
+    -fx-font-size: 14px;
+    -bank-navy: #16324f;
+    -bank-teal: #1f7a6d;
+}
+
+.screen {
+    -fx-padding: 24;
+    -fx-background-color: #eef2f6;
+}
+
+.bank-name {
+    -fx-font-size: 28px;
+    -fx-font-weight: bold;
+    -fx-text-fill: -bank-navy;
+}
+
+.screen-title {
+    -fx-font-size: 20px;
+    -fx-font-weight: bold;
+    -fx-text-fill: -bank-navy;
+}
+
+.section-title {
+    -fx-font-size: 15px;
+    -fx-font-weight: bold;
+    -fx-text-fill: -bank-navy;
+}
+
+.card {
+    -fx-background-color: white;
+    -fx-background-radius: 10;
+    -fx-border-color: #d5dde6;
+    -fx-border-radius: 10;
+    -fx-padding: 18;
+}
+
+.header {
+    -fx-padding: 0 0 4 0;
+}
+
+.muted {
+    -fx-text-fill: #5b6b7b;
+}
+
+.hint, .notice {
+    -fx-text-fill: #6b7785;
+    -fx-font-size: 12px;
+}
+
+.balance {
+    -fx-font-size: 34px;
+    -fx-font-weight: bold;
+    -fx-text-fill: -bank-teal;
+}
+
+.clock {
+    -fx-font-family: "Menlo", "Consolas", monospace;
+    -fx-text-fill: #5b6b7b;
+}
+
+.button.primary {
+    -fx-background-color: -bank-navy;
+    -fx-text-fill: white;
+    -fx-font-weight: bold;
+    -fx-background-radius: 6;
+}
+
+.button.primary:hover {
+    -fx-background-color: derive(-bank-navy, 20%);
+}
+
+.status-bar {
+    -fx-padding: 8 12;
+    -fx-background-color: white;
+    -fx-background-radius: 8;
+}
+
+.status-processing {
+    -fx-text-fill: #8a5a00;
+    -fx-font-weight: bold;
+}
+
+.status-success {
+    -fx-text-fill: #1b7a3a;
+    -fx-font-weight: bold;
+}
+
+.status-failed {
+    -fx-text-fill: #b3261e;
+    -fx-font-weight: bold;
+}
+
+.log {
+    -fx-font-family: "Menlo", "Consolas", monospace;
+    -fx-font-size: 12px;
+}
